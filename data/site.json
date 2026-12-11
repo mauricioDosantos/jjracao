@@ -1,0 +1,139 @@
+{
+  "_ajuda": "Edite este arquivo para trocar textos e imagens. Coloque os arquivos em assets/images/... e informe o caminho em 'image'. Imagem vazia ou inexistente = placeholder.",
+  "site": {
+    "name": "JJ Ração Distribuidora",
+    "tagline": "Atacado & Varejo",
+    "location": "Altos, Piauí, Brasil",
+    "logo": "assets/images/logo.jpg",
+    "whatsapp": "https://api.whatsapp.com/message/YMTC2VO6PAVKN1?autoload=1&app_absent=0&utm_source=ig",
+    "instagram": "https://www.instagram.com/jjracaodistribuidora/",
+    "phone": "(00) 00000-0000",
+    "address": "Altos, Piauí, Brasil – endereço completo a informar",
+    "hours": "Seg a Sáb – horário a informar",
+    "announcement": "Atacado & Varejo em Altos, PI • Peça pelo WhatsApp e confira as ofertas da semana!"
+  },
+  "nav": ["Cachorros", "Gatos", "Peixes", "Pássaros", "Roedores", "Jardinagem", "Agro", "Camping & Lazer", "Medicamentos", "Ofertas"],
+  "banners": [
+    { "title": "Super Oferta", "subtitle": "Somente nesta sexta, sábado e domingo", "image": "", "mobileImage": "", "link": "#ofertas" },
+    { "title": "Segunda de Ofertas", "subtitle": "Antiparasitários e rações com preço especial", "image": "", "mobileImage": "", "link": "#recomendados" },
+    { "title": "Atacado & Varejo", "subtitle": "Condições especiais para lojistas e criadores", "image": "", "mobileImage": "", "link": "#contato" }
+  ],
+  "sideCard": {
+    "title": "Atacado & Varejo",
+    "text": "Condições especiais para o seu pet shop, agropecuária ou criação.",
+    "cta": "Falar no WhatsApp",
+    "bullets": ["Preço de atacado", "Entrega na região"]
+  },
+  "benefits": [
+    { "icon": "tag", "title": "Preço de atacado", "text": "Condições especiais para compras em quantidade" },
+    { "icon": "store", "title": "Retire na loja", "text": "Em Altos, Piauí" },
+    { "icon": "truck", "title": "Entrega na região", "text": "Consulte as condições*" },
+    { "icon": "chat", "title": "Atendimento no WhatsApp", "text": "Peça e tire dúvidas rapidamente" }
+  ],
+  "categoryCircles": [
+    { "name": "Cachorros", "image": "" },
+    { "name": "Gatos", "image": "" },
+    { "name": "Peixes", "image": "" },
+    { "name": "Pássaros", "image": "" },
+    { "name": "Roedores", "image": "" },
+    { "name": "Agro", "image": "" }
+  ],
+  "recommended": {
+    "title": "Produtos Recomendados ❤️",
+    "products": [
+      { "name": "Ração Cães Adultos Carne e Frango 25kg", "image": "", "oldPrice": 233.99, "price": 199.49, "wholesale": 189.9 },
+      { "name": "Ração Cães Adultos Frango e Carne 20kg", "image": "", "oldPrice": 204.99, "price": 198.88, "wholesale": 184.49 },
+      { "name": "Coleira Antiparasitária Pequena 48cm", "image": "", "oldPrice": 105.99, "price": 75.67, "wholesale": 69.9 },
+      { "name": "Ração Gatos Castrados Salmão 10kg", "image": "", "oldPrice": 189.99, "price": 170.2, "wholesale": 162.5 },
+      { "name": "Areia Higiênica para Gatos 4kg", "image": "", "oldPrice": 18.26, "price": 15.28, "wholesale": 13.9 },
+      { "name": "Tapete Higiênico 90x60cm 30 un.", "image": "", "oldPrice": 119.99, "price": 74.19, "wholesale": 69.9 },
+      { "name": "Antipulgas e Carrapatos Cães 4ml", "image": "", "oldPrice": 134.99, "price": 90.76, "wholesale": 84.9 },
+      { "name": "Condicionador de Solo 20kg", "image": "", "oldPrice": 83.99, "price": 39.87, "wholesale": null }
+    ]
+  },
+  "combo": {
+    "title": "EI! LEVE MAIS E PAGUE MENOS!!! 🤩",
+    "label": "Combo · 4 itens",
+    "image": "",
+    "products": [
+      { "name": "Combo Ração Cães Raças Pequenas 10,4kg", "image": "", "oldPrice": 153.46, "price": 142.99 },
+      { "name": "Pack Sachê Cães Adultos 12 un.", "image": "", "oldPrice": 41.88, "price": 34.9 },
+      { "name": "Combo Ração Cães Adultos 15kg", "image": "", "oldPrice": 207.44, "price": 189.99 }
+    ]
+  },
+  "offers": {
+    "title": "Confira as ofertas da semana",
+    "cards": [
+      { "badge": "10% de desconto", "title": "Ração Premium", "text": "Alimento completo e balanceado para o bem-estar diário do seu pet.", "image": "", "cta": "Quero essa oferta" },
+      { "badge": "Mais vendido", "title": "Linha Antiparasitária", "text": "Uso mensal que ajuda no controle de pulgas e carrapatos.", "image": "", "cta": "Quero essa oferta" }
+    ]
+  },
+  "brands": {
+    "title": "+ de 100 marcas em estoque",
+    "items": [
+      { "name": "Marca 1", "image": "" }, { "name": "Marca 2", "image": "" }, { "name": "Marca 3", "image": "" },
+      { "name": "Marca 4", "image": "" }, { "name": "Marca 5", "image": "" }, { "name": "Marca 6", "image": "" },
+      { "name": "Marca 7", "image": "" }, { "name": "Marca 8", "image": "" }
+    ]
+  },
+  "favorites": [
+    {
+      "id": "gatos",
+      "title": "Favoritos dos Gatos",
+      "bannerTitle": "Gatos 3kg",
+      "bannerImage": "",
+      "tabs": ["Alimentação", "Brinquedos e acessórios", "Comportamento e ambiente", "Higiene e Beleza", "Medicamentos", "Todos para gatos"],
+      "products": [
+        { "name": "Ração Gatos Filhotes Frango e Arroz 3kg", "image": "", "oldPrice": 72.32, "price": 68.33 },
+        { "name": "Ração Úmida Sachê Gatos Atum 85g", "image": "", "oldPrice": 2.99, "price": 2.97 },
+        { "name": "Areia Higiênica Tropical 4kg", "image": "", "oldPrice": 12.99, "price": 9.99 },
+        { "name": "Tapete para Caixa de Areia Grande", "image": "", "oldPrice": null, "price": 154.99 },
+        { "name": "Petisco Gatos Carne 80g", "image": "", "oldPrice": 13.25, "price": 9.95 }
+      ]
+    },
+    {
+      "id": "cachorros",
+      "title": "Favoritos dos Cachorros",
+      "bannerTitle": "Cachorros 1kg",
+      "bannerImage": "",
+      "tabs": ["Alimentação", "Brinquedos e acessórios", "Comportamento e ambiente", "Higiene e Beleza", "Medicamentos", "Todos para cachorros"],
+      "products": [
+        { "name": "Ração Cães Sênior Mini e Pequeno 1kg", "image": "", "oldPrice": 30.99, "price": 27.44 },
+        { "name": "Brinquedo Macaco Pelúcia", "image": "", "oldPrice": null, "price": 39.99 },
+        { "name": "Shampoo Hipoalergênico 320ml", "image": "", "oldPrice": 150.95, "price": 124.02 },
+        { "name": "Bifinho Sabor Frango 60g", "image": "", "oldPrice": null, "price": 5.89 },
+        { "name": "Antipulgas Cães acima de 40kg", "image": "", "oldPrice": 134.99, "price": 90.76 }
+      ]
+    }
+  ],
+  "bigBanner": {
+    "title": "Linha Agro e Jardinagem",
+    "text": "Substratos, terra preta, sementes e tudo para o campo e o jardim, direto de Altos.",
+    "cta": "Compre agora",
+    "image": ""
+  },
+  "accessCategories": [
+    { "name": "Produtos para Cachorro", "image": "" },
+    { "name": "Produtos para Gatos", "image": "" },
+    { "name": "Produtos para Pássaros", "image": "" },
+    { "name": "Produtos para Peixes", "image": "" },
+    { "name": "Produtos para Roedores", "image": "" }
+  ],
+  "instagramGallery": {
+    "title": "Siga a gente no Instagram",
+    "items": [
+      { "caption": "Super Oferta", "image": "assets/images/instagram/super-oferta.jpg" },
+      { "caption": "Segunda de Ofertas", "image": "assets/images/instagram/segunda-de-ofertas.jpg" },
+      { "caption": "Dia do Cliente", "image": "assets/images/instagram/dia-do-cliente.jpg" },
+      { "caption": "Feliz Natal", "image": "assets/images/instagram/feliz-natal.jpg" }
+    ]
+  },
+  "footer": {
+    "columns": [
+      { "title": "Categorias", "links": ["Cachorros", "Gatos", "Peixes", "Pássaros", "Roedores", "Jardinagem", "Agro", "Camping & Lazer"] },
+      { "title": "Institucional", "links": ["História", "Nossa Loja", "Trabalhe Conosco", "Fale Conosco"] },
+      { "title": "Atendimento", "links": ["Dúvidas", "Atacado", "Entregas", "Pagamentos"] }
+    ],
+    "legal": "JJ Ração Distribuidora – Altos, Piauí. Site de demonstração."
+  }
+}
